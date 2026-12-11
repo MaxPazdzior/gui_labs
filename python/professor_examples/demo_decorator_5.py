@@ -1,10 +1,17 @@
 # ==============================================================================
 
+import time
+
+# ==============================================================================
+
 def dekoration(funktion):
     def deko_funktion():
+        start = time.time()
         print("deko_funktion vor dem eigentlichen Funktionsaufruf")
         funktion()
         print("deko_funktion nach dem eigentlichen Funktionsaufruf")
+        ende = time.time()
+        print(f"Dauer: {ende - start:.4} s")
     return deko_funktion
 
 
