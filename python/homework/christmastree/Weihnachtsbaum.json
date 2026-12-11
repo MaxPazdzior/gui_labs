@@ -1,0 +1,26 @@
+{
+    "Weihnachtsbaum_01":{
+        "Höhe": 180,
+        "Breite": 120
+    },
+    
+    "Weihnachtsbaum_02":{
+        "Höhe": 200,
+        "Breite": 140
+    },
+
+    "Weihnachtsbaum_03":{
+    "Höhe": 150,
+    "Breite": 100
+    },
+
+    "Weihnachtsbaum_04":{
+        "Höhe": 220,
+        "Breite": 180
+    },
+
+    "Weihnachtsbaum_05":{
+        "Höhe": 300,
+        "Breite": 250
+    }
+}

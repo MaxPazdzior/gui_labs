@@ -1,0 +1,28 @@
+[
+  { "geschlecht": "Mann", "gewicht": 70, "volumen": 500, "getraenk": "Bier" },
+  { "geschlecht": "Mann", "gewicht": 70, "volumen": 1000, "getraenk": "Bier" },
+  { "geschlecht": "Mann", "gewicht": 80, "volumen": 500, "getraenk": "Bier" },
+  { "geschlecht": "Mann", "gewicht": 80, "volumen": 1000, "getraenk": "Bier" },
+  { "geschlecht": "Frau", "gewicht": 60, "volumen": 500, "getraenk": "Bier" },
+  { "geschlecht": "Frau", "gewicht": 60, "volumen": 1000, "getraenk": "Bier" },
+  { "geschlecht": "Frau", "gewicht": 70, "volumen": 500, "getraenk": "Bier" },
+  { "geschlecht": "Frau", "gewicht": 70, "volumen": 1000, "getraenk": "Bier" },
+
+  { "geschlecht": "Mann", "gewicht": 70, "volumen": 200, "getraenk": "Wein" },
+  { "geschlecht": "Mann", "gewicht": 70, "volumen": 400, "getraenk": "Wein" },
+  { "geschlecht": "Mann", "gewicht": 80, "volumen": 200, "getraenk": "Wein" },
+  { "geschlecht": "Mann", "gewicht": 80, "volumen": 400, "getraenk": "Wein" },
+  { "geschlecht": "Frau", "gewicht": 60, "volumen": 200, "getraenk": "Wein" },
+  { "geschlecht": "Frau", "gewicht": 60, "volumen": 400, "getraenk": "Wein" },
+  { "geschlecht": "Frau", "gewicht": 70, "volumen": 200, "getraenk": "Wein" },
+  { "geschlecht": "Frau", "gewicht": 70, "volumen": 400, "getraenk": "Wein" },
+
+  { "geschlecht": "Mann", "gewicht": 70, "volumen": 20, "getraenk": "Scotch" },
+  { "geschlecht": "Mann", "gewicht": 70, "volumen": 40, "getraenk": "Scotch" },
+  { "geschlecht": "Mann", "gewicht": 80, "volumen": 20, "getraenk": "Scotch" },
+  { "geschlecht": "Mann", "gewicht": 80, "volumen": 40, "getraenk": "Scotch" },
+  { "geschlecht": "Frau", "gewicht": 60, "volumen": 20, "getraenk": "Scotch" },
+  { "geschlecht": "Frau", "gewicht": 60, "volumen": 40, "getraenk": "Scotch" },
+  { "geschlecht": "Frau", "gewicht": 70, "volumen": 20, "getraenk": "Scotch" },
+  { "geschlecht": "Frau", "gewicht": 70, "volumen": 40, "getraenk": "Scotch" }
+]
