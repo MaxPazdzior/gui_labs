@@ -1,5 +1,10 @@
 # gui_labs
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-Data-000000?style=for-the-badge&logo=json&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+
 Exercises, homework and course material from the **GUI / Python** course of my vocational retraining (German: *Umschulung*) as an **IT Specialist for Application Development** (*Fachinformatiker für Anwendungsentwicklung*, FIAE).
 
 This repository documents my learning progress: my own homework solutions, the example code shown in class, and the reference solutions provided by the instructor.
