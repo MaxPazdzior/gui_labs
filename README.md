@@ -3,6 +3,8 @@
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-Data-000000?style=for-the-badge&logo=json&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-Styling-1572B6?style=for-the-badge)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
 Exercises, homework and course material from the **GUI / Python** course of my vocational retraining (German: *Umschulung*) as an **IT Specialist for Application Development** (*Fachinformatiker für Anwendungsentwicklung*, FIAE).
@@ -17,9 +19,11 @@ This repository documents my learning progress: my own homework solutions, the e
 
 | Language / Tool | Used for |
 |---|---|
-| **Python 3.13** | All programs and exercises |
+| **Python 3.13** | All Python programs and exercises |
 | **SQL (SQLite)** | Storing and querying data via Python's built-in `sqlite3` module |
 | **JSON** | Input / test data files read with Python's `json` module |
+| **HTML** | Structure and content of the web pages |
+| **CSS** | Styling the web pages |
 
 Topics covered so far:
 
@@ -29,7 +33,9 @@ Topics covered so far:
 - Parameterized SQL queries
 - Error handling with `try` / `except` / `finally`
 - Modular programming with Python packages (`__init__.py`, imports)
-- Decorators
+- Decorators, including logging and time measurement
+- HTML basics: headings, text, links, images, lists, tables and forms
+- CSS: inline, internal and external styles, animations with `@keyframes`
 
 ---
 
@@ -37,6 +43,9 @@ Topics covered so far:
 
 ```
 gui_labs/
+├── html/
+│   ├── exercises/                # My own HTML / CSS exercises and homework
+│   └── professor_examples/       # Example pages shown in class
 ├── python/
 │   ├── homework/                 # My own homework solutions
 │   │   ├── bloodalcohol/         # Blood alcohol calculator (Widmark formula)
@@ -102,12 +111,26 @@ There are two versions:
 
 ---
 
-## Professor Examples — `python/professor_examples/`
+## HTML Exercises — `html/exercises/`
 
-Code demonstrated during class:
+- `14.12.2026_about_me_homework.html` — a page introducing myself, styled with internal CSS
+- `15.12.2026_portfolio_exercise.html` — a small portfolio page with in-page links, a list and a project table, styled with the external `style.css`
 
-- **Decorators** — `demo_decorator_1.py` to `demo_decorator_5.py`: functions as objects, wrapping functions, the `@` syntax
+---
+
+## Professor Examples
+
+Code demonstrated during class.
+
+### Python — `python/professor_examples/`
+
+- **Decorators** — `demo_decorator_1.py` to `demo_decorator_8.py`: functions as objects, wrapping functions, the `@` syntax, logging, arguments and return values (`*args`, `**kwargs`), time measurement
 - **SQLite** — `sql_create_data.py` (create & fill a table), `sql_add_data.py` (add data), `sql_read_database.py` (read data)
+
+### HTML / CSS — `html/professor_examples/`
+
+- **HTML** — `html_demo_1.html` to `html_demo_4.html`: basic page structure, headings and text, links, a contact form
+- **CSS** — `html_css_demo_1.html` with `style.css`: inline, internal and external CSS
 
 ## Professor Solutions — `python/professor_solutions/`
 
@@ -117,7 +140,7 @@ Code demonstrated during class:
 
 ## Getting Started
 
-**Requirements:** Python 3.10 or newer. No external packages are needed — only the standard library (`json`, `sqlite3`).
+**Requirements:** Python 3.10 or newer. No external packages are needed — only the standard library (`json`, `sqlite3`, `time`). The HTML pages can be opened directly in any browser.
 
 ```bash
 git clone <repository-url>
