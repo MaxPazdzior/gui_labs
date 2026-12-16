@@ -1,0 +1,34 @@
+<!--==============================================================================-->
+
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS-Einbindung</title>
+
+    <!-- 2. Intern: im head, gilt für die ganze Seite -->
+    <style>
+        h1 {
+            color: darkblue;
+        }
+    </style>
+
+    <!-- 3. Extern: ausgelagerte Datei (Standard, empfohlen!) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 1. Inline: direkt am Element (nur für Tests/Notfälle) -->
+    <h1 style="color: red;">Diese Überschrift ist rot (inline)</h1>
+
+    <h2>Diese Überschrift ist von "intern" beeinflusst</h2>
+
+    <p>Dieser Absatz wird von der externen Datei <code>style.css</code> gestaltet.</p>
+
+    <h1>Nächste Überschrift</h1>
+</body>
+
+</html>
+
+<!--==============================================================================-->
