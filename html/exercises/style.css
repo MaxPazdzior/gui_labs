@@ -1,0 +1,36 @@
+body {
+    background-color: slategrey;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+    text-align: center;
+}
+
+h1 {
+    animation: rgb-wechsel 5s infinite linear;
+    text-align: center;
+}
+
+@keyframes rgb-wechsel {
+    0% {
+        color: rgb(255, 0, 0);
+    }
+
+    33% {
+        color: rgb(0, 255, 0);
+    }
+
+    66% {
+        color: rgb(0, 0, 255);
+    }
+
+    100% {
+        color: rgb(255, 0, 0);
+    }
+}
+
+table {
+    color: yellow;
+}
